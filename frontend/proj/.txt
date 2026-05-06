@@ -1,0 +1,15 @@
+navbar
+landing page
+markkey
+about
+playfull
+card session
+ready
+footer
+
+each of them ia a componenty {each compo van have some sub compoents }
+
+rem: 3	
+	landing pag eloadin g
+	page scroll wait speed up etc
+	responmsiveness{mob friendlhy}

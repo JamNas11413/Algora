@@ -1,0 +1,19 @@
+@font-face {
+    font-family: Founders_Grotesk;
+    src: url(./fonts/FoundersGrotesk-Semibold.ttf) format('truetype');
+}
+
+@font-face {
+    font-family: NeueMontreal;
+    src: url(./fonts/NeueMontreal-Regular.ttf) format('truetype');
+}
+
+@import "tailwindcss";
+
+@theme{
+    --font-family-sans: 'Founders_Grotesk', sans-serif;
+}
+
+@theme{
+    --font-NeueMontreal: 'NeueMontreal', serif;
+}
